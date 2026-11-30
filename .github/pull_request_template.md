@@ -2,7 +2,7 @@
 
 | Nome | Matrícula | Usuário do GitHub |
 | --- | --- | --- |
-|  |  |  |
+| Angel Alexander Diaz Blonder | 2419870 | https://github.com/angeldzbr-a11y |
 
 ## Conferência da importação
 
